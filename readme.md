@@ -1,6 +1,13 @@
 # Broadlink CLI - SmartIR
 
-Use your Broadlink RM4 Pro and RM4 Mini to easily learn codes to control Climate, Fan and Media devices. Easily be walked through the process of learning each of the codes, while getting a json output that is compatible with [SmartIR](https://github.com/smartHomeHub/SmartIR) & [Home Assistant](https://www.home-assistant.io/).
+Use your Broadlink RM4 Pro and RM4 Mini to easily learn codes to control Climate, Fan, Media and Light devices. Easily be walked through the process of learning each of the codes, while getting a json output that is compatible with [SmartIR](https://github.com/smartHomeHub/SmartIR) & [Home Assistant](https://www.home-assistant.io/).
+
+Supports SmartIR codebook JSON format fields for Broadlink devices:
+- `Base64` (without `b64:` prefix) and `Hex` encodings, plus multi-packet command sequences (press `A` during confirmation to append another packet)
+- **Climate**: `minTemperature`, `maxTemperature`, `precision`, `operationModes` (including `auto`), `fanModes`, optional `swingModes`, `commands.off`, and optional `commands.on`
+- **Fan**: `speed`, `commands.off`, `commands.default` or `commands.forward`/`commands.reverse`, and optional `commands.oscillate`
+- **Media player**: selectable optional commands (`on`, `off`, `volumeUp`, `volumeDown`, `mute`, `nextChannel`, `previousChannel`), optional `sources`, and optional numeric channel digits (`Channel 0`–`Channel 9`)
+- **Light**: `brightness` (1–255), `colorTemperature` (Kelvin), and selectable commands (`on`, `off`, `brighten`, `dim`, `warmer`, `colder`, `night`)
 
 Check out the demo, you'll see how easy it is.
 
