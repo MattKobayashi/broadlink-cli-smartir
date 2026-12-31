@@ -1,0 +1,23 @@
+[project]
+name = "broadlink-cli-smartir"
+version = "0.1.0"
+description = "A CLI tool to help you learn codes for Climate, Fan and Media devices for SmartIR and Home Assistant"
+readme = "README.md"
+authors = [{ name = "Matthew Kobayashi", email = "matthew@kobayashi.au" }]
+requires-python = ">=3.14"
+dependencies = [
+    "broadlink==0.19.0",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "prompt-toolkit==3.0.53",
+    "pycparser==3.12",
+    "questionary==2.1.1",
+    "wcwidth==0.9.7",
+]
+
+[project.scripts]
+broadlink-cli-smartir = "broadlink_cli_smartir:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
